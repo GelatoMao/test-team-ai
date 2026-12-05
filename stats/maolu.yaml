@@ -1,14 +1,48 @@
 username: maolu
-updatedAt: 2026-12-05T02:38:35.316Z
+updatedAt: 2026-12-05T02:57:31.468Z
 skills: {}
 interventions:
-  sessions: 7
+  sessions: 9
   interrupt: 0
   toolReject: 0
   correction: 0
 attended:
   interventions:
-    sessions: 3
+    sessions: 5
     interrupt: 0
     toolReject: 0
     correction: 0
+  prompts: 2
+  tokens:
+    input: 0
+    output: 0
+    cacheRead: 0
+    cacheCreation: 0
+  daily:
+    2026-12-05:
+      sessionsEnded: 1
+      sessionsSucceeded: 1
+      promptTurns: 1
+      durationMs: 3155
+      sessionsCorrected: 0
+      pricedRequests: 0
+      costMicros: 0
+      cacheReadTokens: 0
+      cacheEligibleInputTokens: 0
+prompts: 2
+tokens:
+  input: 0
+  output: 0
+  cacheRead: 0
+  cacheCreation: 0
+daily:
+  2026-12-05:
+    sessionsEnded: 1
+    sessionsSucceeded: 1
+    promptTurns: 1
+    durationMs: 3155
+    sessionsCorrected: 0
+    pricedRequests: 0
+    costMicros: 0
+    cacheReadTokens: 0
+    cacheEligibleInputTokens: 0

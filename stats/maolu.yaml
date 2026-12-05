@@ -1,51 +1,59 @@
 username: maolu
-updatedAt: 2026-12-05T02:57:46.260Z
+updatedAt: 2026-12-05T09:10:07.919Z
 skills:
   teamai:
     count: 1
     lastUsed: 2026-12-05T02:57:28.592Z
 interventions:
-  sessions: 9
+  sessions: 10
   interrupt: 0
   toolReject: 0
   correction: 0
 attended:
   interventions:
-    sessions: 5
+    sessions: 6
     interrupt: 0
     toolReject: 0
     correction: 0
-  prompts: 2
+  prompts: 14
   tokens:
-    input: 0
-    output: 0
-    cacheRead: 0
-    cacheCreation: 0
+    input: 288
+    output: 52291
+    cacheRead: 2889056
+    cacheCreation: 11109516
   daily:
     2026-12-05:
-      sessionsEnded: 1
-      sessionsSucceeded: 1
-      promptTurns: 1
-      durationMs: 3155
+      sessionsEnded: 2
+      sessionsSucceeded: 2
+      promptTurns: 14
+      durationMs: 1838465
       sessionsCorrected: 0
       pricedRequests: 0
       costMicros: 0
-      cacheReadTokens: 0
-      cacheEligibleInputTokens: 0
-prompts: 2
+      cacheReadTokens: 2889056
+      cacheEligibleInputTokens: 13998860
+prompts: 14
 tokens:
-  input: 0
-  output: 0
-  cacheRead: 0
-  cacheCreation: 0
+  input: 288
+  output: 52291
+  cacheRead: 2889056
+  cacheCreation: 11109516
 daily:
   2026-12-05:
-    sessionsEnded: 1
-    sessionsSucceeded: 1
-    promptTurns: 1
-    durationMs: 3155
+    sessionsEnded: 2
+    sessionsSucceeded: 2
+    promptTurns: 14
+    durationMs: 1838465
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
-    cacheReadTokens: 0
-    cacheEligibleInputTokens: 0
+    cacheReadTokens: 2889056
+    cacheEligibleInputTokens: 13998860
+outcomes:
+  attended:
+    none:
+      sessions: 4
+      tokens:
+        input: 0
+        output: 0
+      interventions: 0

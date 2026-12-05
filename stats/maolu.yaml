@@ -1,6 +1,9 @@
 username: maolu
-updatedAt: 2026-12-05T02:57:31.468Z
-skills: {}
+updatedAt: 2026-12-05T02:57:46.260Z
+skills:
+  teamai:
+    count: 1
+    lastUsed: 2026-12-05T02:57:28.592Z
 interventions:
   sessions: 9
   interrupt: 0

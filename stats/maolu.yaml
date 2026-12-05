@@ -1,8 +1,14 @@
 username: maolu
-updatedAt: 2026-10-18T07:28:38.086Z
+updatedAt: 2026-12-05T02:33:45.048Z
 skills: {}
 interventions:
-  sessions: 4
+  sessions: 5
   interrupt: 0
   toolReject: 0
   correction: 0
+attended:
+  interventions:
+    sessions: 1
+    interrupt: 0
+    toolReject: 0
+    correction: 0

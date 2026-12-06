@@ -1,17 +1,17 @@
 username: maolu
-updatedAt: 2026-12-06T06:48:11.101Z
+updatedAt: 2026-12-06T09:56:45.407Z
 skills:
   teamai:
     count: 1
     lastUsed: 2026-12-05T02:57:28.592Z
 interventions:
-  sessions: 16
+  sessions: 17
   interrupt: 0
   toolReject: 0
   correction: 0
 attended:
   interventions:
-    sessions: 12
+    sessions: 13
     interrupt: 0
     toolReject: 0
     correction: 0
@@ -72,8 +72,8 @@ daily:
 outcomes:
   attended:
     none:
-      sessions: 9
+      sessions: 11
       tokens:
-        input: 288
-        output: 52291
+        input: 44971
+        output: 52356
       interventions: 0
